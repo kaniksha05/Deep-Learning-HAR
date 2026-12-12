@@ -1,0 +1,124 @@
+{
+  "nn_total_errors": 138,
+  "lsvc_total_errors": 120,
+  "shared_errors": 86,
+  "nn_only_errors": 52,
+  "lsvc_only_errors": 34,
+  "nn_top_confusions": [
+    {
+      "True": "SITTING",
+      "Predicted": "STANDING",
+      "Pair": "SITTING -> STANDING",
+      "Count": 60,
+      "Share (%)": 43.47826086956522
+    },
+    {
+      "True": "WALKING_UPSTAIRS",
+      "Predicted": "WALKING",
+      "Pair": "WALKING_UPSTAIRS -> WALKING",
+      "Count": 34,
+      "Share (%)": 24.637681159420293
+    },
+    {
+      "True": "STANDING",
+      "Predicted": "SITTING",
+      "Pair": "STANDING -> SITTING",
+      "Count": 17,
+      "Share (%)": 12.318840579710146
+    },
+    {
+      "True": "WALKING_DOWNSTAIRS",
+      "Predicted": "WALKING",
+      "Pair": "WALKING_DOWNSTAIRS -> WALKING",
+      "Count": 10,
+      "Share (%)": 7.246376811594203
+    },
+    {
+      "True": "WALKING",
+      "Predicted": "WALKING_DOWNSTAIRS",
+      "Pair": "WALKING -> WALKING_DOWNSTAIRS",
+      "Count": 7,
+      "Share (%)": 5.072463768115942
+    }
+  ],
+  "lsvc_top_confusions": [
+    {
+      "True": "SITTING",
+      "Predicted": "STANDING",
+      "Pair": "SITTING -> STANDING",
+      "Count": 60,
+      "Share (%)": 50.0
+    },
+    {
+      "True": "STANDING",
+      "Predicted": "SITTING",
+      "Pair": "STANDING -> SITTING",
+      "Count": 17,
+      "Share (%)": 14.166666666666666
+    },
+    {
+      "True": "LAYING",
+      "Predicted": "STANDING",
+      "Pair": "LAYING -> STANDING",
+      "Count": 10,
+      "Share (%)": 8.333333333333332
+    },
+    {
+      "True": "WALKING_DOWNSTAIRS",
+      "Predicted": "WALKING",
+      "Pair": "WALKING_DOWNSTAIRS -> WALKING",
+      "Count": 8,
+      "Share (%)": 6.666666666666667
+    },
+    {
+      "True": "WALKING_UPSTAIRS",
+      "Predicted": "WALKING",
+      "Pair": "WALKING_UPSTAIRS -> WALKING",
+      "Count": 8,
+      "Share (%)": 6.666666666666667
+    }
+  ],
+  "nn_conf_correct_mean": 0.9838472604751587,
+  "nn_conf_error_mean": 0.8058205246925354,
+  "nn_high_conf_error_rate": 0.427536231884058,
+  "nn_burst_3plus_share": 0.3695652173913043,
+  "nn_max_burst_len": 12,
+  "top_signal_families": [
+    {
+      "Signal Family": "tGravityAcc",
+      "Num Features": 40,
+      "Macro-F1 Drop": 0.32626661879541957,
+      "Std": 0.01164468704389734
+    },
+    {
+      "Signal Family": "tBodyGyroJerk",
+      "Num Features": 40,
+      "Macro-F1 Drop": 0.04330933585646022,
+      "Std": 0.0022028406412390195
+    },
+    {
+      "Signal Family": "fBodyAccJerk",
+      "Num Features": 79,
+      "Macro-F1 Drop": 0.03514582391556276,
+      "Std": 0.002639955026475875
+    },
+    {
+      "Signal Family": "tBodyAccJerk",
+      "Num Features": 40,
+      "Macro-F1 Drop": 0.03483109196353233,
+      "Std": 0.004378639727407404
+    },
+    {
+      "Signal Family": "fBodyAccMag",
+      "Num Features": 13,
+      "Macro-F1 Drop": 0.030171218296231837,
+      "Std": 0.0025429554203204685
+    },
+    {
+      "Signal Family": "fBodyAcc",
+      "Num Features": 79,
+      "Macro-F1 Drop": 0.02460482635732746,
+      "Std": 0.0016091383443318336
+    }
+  ]
+}
