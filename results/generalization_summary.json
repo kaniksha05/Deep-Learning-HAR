@@ -1,0 +1,98 @@
+{
+  "per_participant": [
+    {
+      "Subject": 9,
+      "Samples": 288,
+      "NN Acc": 0.875,
+      "NN Macro-F1": 0.8745155043790763,
+      "LinearSVC Acc": 0.90625,
+      "LinearSVC Macro-F1": 0.905050166323578,
+      "LogReg Acc": 0.9097222222222222
+    },
+    {
+      "Subject": 10,
+      "Samples": 294,
+      "NN Acc": 0.9013605442176871,
+      "NN Macro-F1": 0.900195644092113,
+      "LinearSVC Acc": 0.8775510204081632,
+      "LinearSVC Macro-F1": 0.8840168514786685,
+      "LogReg Acc": 0.8503401360544217
+    },
+    {
+      "Subject": 4,
+      "Samples": 317,
+      "NN Acc": 0.9337539432176656,
+      "NN Macro-F1": 0.9342635490200503,
+      "LinearSVC Acc": 0.9558359621451105,
+      "LinearSVC Macro-F1": 0.9556227379178198,
+      "LogReg Acc": 0.9526813880126183
+    },
+    {
+      "Subject": 12,
+      "Samples": 320,
+      "NN Acc": 0.946875,
+      "NN Macro-F1": 0.9457111283255655,
+      "LinearSVC Acc": 0.95625,
+      "LinearSVC Macro-F1": 0.9564373897707231,
+      "LogReg Acc": 0.95
+    },
+    {
+      "Subject": 18,
+      "Samples": 364,
+      "NN Acc": 0.9642857142857143,
+      "NN Macro-F1": 0.9614635646667372,
+      "LinearSVC Acc": 0.9642857142857143,
+      "LinearSVC Macro-F1": 0.9613166653693993,
+      "LogReg Acc": 0.9340659340659341
+    },
+    {
+      "Subject": 20,
+      "Samples": 354,
+      "NN Acc": 0.9689265536723164,
+      "NN Macro-F1": 0.9714131202891911,
+      "LinearSVC Acc": 0.9745762711864406,
+      "LinearSVC Macro-F1": 0.9773777715995801,
+      "LogReg Acc": 0.9519774011299436
+    },
+    {
+      "Subject": 2,
+      "Samples": 302,
+      "NN Acc": 0.9801324503311258,
+      "NN Macro-F1": 0.9796001631986945,
+      "LinearSVC Acc": 0.9933774834437086,
+      "LinearSVC Macro-F1": 0.9932659932659932,
+      "LogReg Acc": 0.9867549668874173
+    },
+    {
+      "Subject": 13,
+      "Samples": 327,
+      "NN Acc": 0.9908256880733946,
+      "NN Macro-F1": 0.9902319902319903,
+      "LinearSVC Acc": 0.9908256880733946,
+      "LinearSVC Macro-F1": 0.9902319902319903,
+      "LogReg Acc": 0.9877675840978594
+    },
+    {
+      "Subject": 24,
+      "Samples": 381,
+      "NN Acc": 0.994750656167979,
+      "NN Macro-F1": 0.9951335606706451,
+      "LinearSVC Acc": 0.994750656167979,
+      "LinearSVC Macro-F1": 0.9951335606706451,
+      "LogReg Acc": 0.9921259842519685
+    }
+  ],
+  "nn_subject_f1_mean": 0.9502809138748959,
+  "nn_subject_f1_std": 0.04117866419093421,
+  "nn_subject_f1_min": 0.8745155043790763,
+  "nn_subject_f1_max": 0.9951335606706451,
+  "lsvc_subject_f1_mean": 0.9576059029587108,
+  "lsvc_subject_f1_std": 0.03926174596489457,
+  "lsvc_subject_f1_min": 0.8840168514786685,
+  "lsvc_subject_f1_max": 0.9951335606706451,
+  "random_cv_f1_mean": 0.98731875895097,
+  "random_cv_f1_std": 0.003048797228245125,
+  "grouped_cv_f1_mean": 0.9363655712105319,
+  "grouped_cv_f1_std": 0.03589035692050492,
+  "optimism_bias_f1": 0.05095318774043811
+}
