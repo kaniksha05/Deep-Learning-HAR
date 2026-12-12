@@ -1,0 +1,21 @@
+{
+  "expected_initial_loss": 1.7918,
+  "observed_initial_loss_mean": 1.7957,
+  "observed_initial_loss_std": 0.0076,
+  "single_step_loss_before": 1.7378,
+  "single_step_loss_after": 1.6024,
+  "grad_norms": {
+    "net.0.weight": 0.7325,
+    "net.0.bias": 0.0448,
+    "net.2.weight": 0.4132,
+    "net.2.bias": 0.1492,
+    "net.4.weight": 0.3173,
+    "net.4.bias": 0.4189
+  },
+  "small_batch_n": 36,
+  "small_batch_final_loss": 1e-06,
+  "small_batch_final_acc": 1.0,
+  "shuffled_label_val_acc": 0.1677,
+  "shuffled_label_val_loss": 2.0519,
+  "all_checks_passed": true
+}

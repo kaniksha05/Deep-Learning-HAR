@@ -1,0 +1,195 @@
+[
+  {
+    "experiment": "Exp1: Base MLP (128-64, ReLU, No Reg)",
+    "params": 80582,
+    "best_epoch": 18,
+    "epochs_run": 33,
+    "train_acc": 0.9775472019050859,
+    "val_acc": 0.9660556687033266,
+    "val_macro_f1": 0.9637242397211522,
+    "best_val_loss": 0.10472895205020905,
+    "train_time_s": 1.4140198749955744,
+    "inf_ms_per_1k": 0.15808113015118358,
+    "config": {
+      "hidden_dims": [
+        128,
+        64
+      ],
+      "activation": "relu",
+      "use_bn": false,
+      "dropout": 0.0,
+      "optimizer": "adam",
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 64,
+      "epochs": 80,
+      "patience": 15
+    }
+  },
+  {
+    "experiment": "Exp2: + Dropout(0.3) + AdamW(1e-2)",
+    "params": 80582,
+    "best_epoch": 22,
+    "epochs_run": 37,
+    "train_acc": 0.9948970913420649,
+    "val_acc": 0.9728445349626612,
+    "val_macro_f1": 0.9709053498030409,
+    "best_val_loss": 0.09511216729879379,
+    "train_time_s": 1.757201708998764,
+    "inf_ms_per_1k": 0.1585342795575431,
+    "config": {
+      "hidden_dims": [
+        128,
+        64
+      ],
+      "activation": "relu",
+      "use_bn": false,
+      "dropout": 0.3,
+      "optimizer": "adamw",
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "batch_size": 64,
+      "epochs": 80,
+      "patience": 15
+    }
+  },
+  {
+    "experiment": "Exp3: + BatchNorm + GELU (128-64)",
+    "params": 80966,
+    "best_epoch": 28,
+    "epochs_run": 43,
+    "train_acc": 0.9988093213131485,
+    "val_acc": 0.9803122878479293,
+    "val_macro_f1": 0.9790752609020444,
+    "best_val_loss": 0.06484123319387436,
+    "train_time_s": 3.0695208749966696,
+    "inf_ms_per_1k": 0.24200916292338054,
+    "config": {
+      "hidden_dims": [
+        128,
+        64
+      ],
+      "activation": "gelu",
+      "use_bn": true,
+      "dropout": 0.3,
+      "optimizer": "adamw",
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "batch_size": 64,
+      "epochs": 80,
+      "patience": 15
+    }
+  },
+  {
+    "experiment": "Exp4a: Deeper/Wider (256-128-64)",
+    "params": 186310,
+    "best_epoch": 27,
+    "epochs_run": 42,
+    "train_acc": 0.997278448715768,
+    "val_acc": 0.9857433808553971,
+    "val_macro_f1": 0.9848874480487488,
+    "best_val_loss": 0.04521370679140091,
+    "train_time_s": 4.304366957992897,
+    "inf_ms_per_1k": 0.47865716021448546,
+    "config": {
+      "hidden_dims": [
+        256,
+        128,
+        64
+      ],
+      "activation": "gelu",
+      "use_bn": true,
+      "dropout": 0.3,
+      "optimizer": "adamw",
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "batch_size": 64,
+      "epochs": 80,
+      "patience": 15
+    }
+  },
+  {
+    "experiment": "Exp4b: Compact Shallow (128)",
+    "params": 72966,
+    "best_epoch": 62,
+    "epochs_run": 77,
+    "train_acc": 0.998639224357884,
+    "val_acc": 0.9816700610997964,
+    "val_macro_f1": 0.9804985557379066,
+    "best_val_loss": 0.062469836324453354,
+    "train_time_s": 3.917850334008108,
+    "inf_ms_per_1k": 0.1742335387144569,
+    "config": {
+      "hidden_dims": [
+        128
+      ],
+      "activation": "gelu",
+      "use_bn": true,
+      "dropout": 0.3,
+      "optimizer": "adamw",
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "batch_size": 64,
+      "epochs": 80,
+      "patience": 15
+    }
+  },
+  {
+    "experiment": "Exp5: Strong Reg + CosineLR + LS(0.05)",
+    "params": 80966,
+    "best_epoch": 65,
+    "epochs_run": 80,
+    "train_acc": 1.0,
+    "val_acc": 0.9837067209775967,
+    "val_macro_f1": 0.9820832382934582,
+    "best_val_loss": 0.09235929697751999,
+    "train_time_s": 5.727468291996047,
+    "inf_ms_per_1k": 0.2345692468155871,
+    "config": {
+      "hidden_dims": [
+        128,
+        64
+      ],
+      "activation": "gelu",
+      "use_bn": true,
+      "dropout": 0.4,
+      "optimizer": "adamw",
+      "lr": 0.001,
+      "weight_decay": 0.03,
+      "batch_size": 64,
+      "epochs": 80,
+      "patience": 20,
+      "cosine_lr": true,
+      "label_smoothing": 0.05
+    }
+  },
+  {
+    "experiment": "Exp6: PCA(95%, 102 PCs) + MLP(128-64)",
+    "params": 21958,
+    "best_epoch": 11,
+    "epochs_run": 26,
+    "train_acc": 0.9826501105630209,
+    "val_acc": 0.9626612355736592,
+    "val_macro_f1": 0.9587251702696848,
+    "best_val_loss": 0.1094149723649025,
+    "train_time_s": 1.441021709004417,
+    "inf_ms_per_1k": 0.1733564178254493,
+    "config": {
+      "hidden_dims": [
+        128,
+        64
+      ],
+      "activation": "gelu",
+      "use_bn": true,
+      "dropout": 0.3,
+      "optimizer": "adamw",
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "batch_size": 64,
+      "epochs": 80,
+      "patience": 15,
+      "use_pca": true,
+      "pca_components": 100
+    }
+  }
+]

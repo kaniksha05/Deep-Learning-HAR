@@ -1,0 +1,30 @@
+{
+  "selected_experiment": "Exp4a: Deeper/Wider (256-128-64)",
+  "in_dim": 561,
+  "num_classes": 6,
+  "config": {
+    "hidden_dims": [
+      256,
+      128,
+      64
+    ],
+    "activation": "gelu",
+    "use_bn": true,
+    "dropout": 0.3,
+    "optimizer": "adamw",
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "batch_size": 64,
+    "epochs": 80,
+    "patience": 15
+  },
+  "val_acc_seed42": 0.9857433808553971,
+  "val_macro_f1_seed42": 0.9848874480487488,
+  "val_acc_3seed_mean": 0.9807648789318851,
+  "val_acc_3seed_std": 0.0035637057587743085,
+  "val_f1_3seed_mean": 0.9800018385990593,
+  "val_f1_3seed_std": 0.003532976668351558,
+  "params": 186310,
+  "train_time_s": 4.304366957992897,
+  "inf_ms_per_1k": 0.47865716021448546
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "model": "Dummy (Most Frequent)",
+    "type": "Dummy",
+    "val_acc": 0.1758316361167685,
+    "val_macro_f1": 0.049846035411855276,
+    "test_acc": 0.18221920597217509,
+    "test_macro_f1": 0.05137772675086108,
+    "train_time_s": 0.0038682080048602074,
+    "test_inf_ms_per_1k": 0.0031812007554459457,
+    "model_size_kb": 0.6318359375
+  },
+  {
+    "model": "LogReg (C=0.1)",
+    "type": "Classical ML",
+    "val_acc": 0.9517990495587237,
+    "val_macro_f1": 0.9462811769104862,
+    "test_acc": 0.9480827960637936,
+    "test_macro_f1": 0.948040783348527,
+    "train_time_s": 0.0682823339884635,
+    "test_inf_ms_per_1k": 0.09194367164180244,
+    "model_size_kb": 14.0615234375
+  },
+  {
+    "model": "LinearSVC (C=0.1)",
+    "type": "Classical ML",
+    "val_acc": 0.9708078750848609,
+    "val_macro_f1": 0.9693051617151721,
+    "test_acc": 0.9592806243637597,
+    "test_macro_f1": 0.959940727706415,
+    "train_time_s": 1.469627667000168,
+    "test_inf_ms_per_1k": 0.37212996073016624,
+    "model_size_kb": 27.0810546875
+  },
+  {
+    "model": "RBF SVC (C=5.0)",
+    "type": "Classical ML",
+    "val_acc": 0.9436524100475221,
+    "val_macro_f1": 0.9376381950084108,
+    "test_acc": 0.9507974211062097,
+    "test_macro_f1": 0.9496019269596084,
+    "train_time_s": 0.43236237499513663,
+    "test_inf_ms_per_1k": 241.48823685415059,
+    "model_size_kb": 7788.7373046875
+  },
+  {
+    "model": "RandomForest (depth=12)",
+    "type": "Classical ML",
+    "val_acc": 0.9151391717583164,
+    "val_macro_f1": 0.9051028507698392,
+    "test_acc": 0.9256871394638616,
+    "test_macro_f1": 0.9221519186047896,
+    "train_time_s": 0.9463330419966951,
+    "test_inf_ms_per_1k": 4.6449779428324875,
+    "model_size_kb": 8435.0869140625
+  },
+  {
+    "model": "Dense NN (256-128-64, BN+GELU)",
+    "type": "Deep Learning",
+    "val_acc": 0.9857433808553971,
+    "val_macro_f1": 0.9848874480487488,
+    "test_acc": 0.9531727180183237,
+    "test_macro_f1": 0.9531612090447656,
+    "train_time_s": 4.304366957992897,
+    "test_inf_ms_per_1k": 0.46603885445061816,
+    "model_size_kb": 738.9208984375
+  }
+]

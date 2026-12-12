@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+data/raw/
+data/processed/*.npz
+data/processed/*.joblib
+HAR_Presentation_v2.pptx
+Speaker_Notes.pdf
